@@ -54,14 +54,17 @@ function Hero() {
             ))}
           </div>
         </div>
-        <div className="reveal hidden lg:block" style={{ animationDelay: '0.15s' }}>
+        <div
+          className="reveal mx-auto w-full max-w-sm lg:max-w-none"
+          style={{ animationDelay: '0.15s' }}
+        >
           <Frame className="p-6">
             <div className="pixel-grid-dense -m-2 p-6">
               <div className="mb-4 flex items-center justify-between text-[11px] tracking-[0.25em] text-paper-faint">
                 <span>// PROFILE</span>
                 <span className="text-neon">● ONLINE</span>
               </div>
-              <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden border border-ink-line bg-ink">
+              <div className="relative mx-auto aspect-[4/5] w-full overflow-hidden border border-ink-line bg-ink">
                 <img
                   src={profileImg}
                   alt="Vignesh S — freelance web developer"
