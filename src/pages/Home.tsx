@@ -315,6 +315,17 @@ function Contact() {
                 {CONTACT.whatsapp}
               </a>
             </p>
+            <p className="text-paper-dim">
+              <span className="text-neon">@</span> instagram —{' '}
+              <a
+                href="https://www.instagram.com/the.pixelcorner/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-paper hover:text-neon"
+              >
+                @the.pixelcorner
+              </a>
+            </p>
           </div>
           <div className="mt-8">
             <Button href={CONTACT.whatsappLink} className="w-full">

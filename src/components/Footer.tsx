@@ -2,9 +2,9 @@ import { Logo } from './Logo'
 import { scrollToSection } from './ui'
 
 const SOCIALS = [
-  { label: 'GitHub', href: '#' },
-  { label: 'LinkedIn', href: '#' },
-  { label: 'Instagram', href: '#' },
+  { label: 'Instagram', href: 'https://www.instagram.com/the.pixelcorner/' },
+  { label: 'GitHub', href: 'https://github.com/Vicky2-code' },
+  { label: 'Email', href: 'mailto:svigneshvicky229@gmail.com' },
 ]
 
 export function Footer() {
